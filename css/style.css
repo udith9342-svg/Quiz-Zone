@@ -197,3 +197,139 @@ body
 .quiz-card:hover {
     transform: translateY(-8px);
 }
+/* Quiz Result Page */
+
+.result-container {
+    width: 90%;
+    max-width: 600px;
+    margin: 60px auto;
+    padding: 40px;
+    text-align: center;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+}
+
+.result-container h1 {
+    font-size: 32px;
+    margin-bottom: 25px;
+}
+
+.result-container h2 {
+    margin: 15px 0;
+}
+
+.result-container h3 {
+    color: #6558e8;
+    font-size: 25px;
+    margin: 20px 0;
+}
+
+.result-container p {
+    font-size: 17px;
+    color: #666b83;
+    margin: 15px 0 25px;
+}
+
+.progress-bar {
+    width: 100%;
+    height: 15px;
+    background: #e5e7eb;
+    border-radius: 20px;
+    overflow: hidden;
+    margin: 20px 0;
+}
+
+#progressFill {
+    height: 100%;
+    width: 0%;
+    background: #6558e8;
+    border-radius: 20px;
+    transition: width 0.8s ease;
+}
+
+.result-container button {
+    background: #6558e8;
+    color: white;
+    border: none;
+    padding: 13px 25px;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.result-container button:hover {
+    background: #493bc5;
+}
+
+/* Quiz Question Page */
+
+body {
+    overflow-x: hidden;
+}
+
+body:has(input[type="radio"]) {
+    text-align: center;
+}
+
+body:has(input[type="radio"]) > center {
+    display: block;
+    width: 90%;
+    max-width: 650px;
+    margin: 20px auto;
+    padding: 15px;
+}
+
+body:has(input[type="radio"]) h1 {
+    color: #202344;
+    font-size: 36px;
+    margin: 25px 0 12px;
+}
+
+body:has(input[type="radio"]) h3 {
+    color: #666b83;
+    font-size: 18px;
+}
+
+body:has(input[type="radio"]) h2 {
+    color: #6558e8;
+    font-size: 25px;
+    margin: 20px 0;
+}
+
+body:has(input[type="radio"]) input[type="radio"] {
+    accent-color: #6558e8;
+    cursor: pointer;
+    margin-right: 10px;
+}
+
+body:has(input[type="radio"]) label {
+    font-size: 17px;
+    color: #202344;
+    cursor: pointer;
+}
+
+body:has(input[type="radio"]) button {
+    background: #6558e8;
+    color: white;
+    border: none;
+    padding: 13px 32px;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+body:has(input[type="radio"]) button:hover {
+    background: #493bc5;
+    transform: translateY(-3px);
+}
+
+#result {
+    text-align: center;
+    font-size: 18px;
+    font-weight: bold;
+    color: #6558e8;
+    margin: 20px auto;
+}
