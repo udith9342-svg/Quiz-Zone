@@ -9,6 +9,7 @@ body {
     background: #f4f6ff;
     color: #202344;
     min-height: 100vh;
+    overflow-x: hidden;
 }
 
 
@@ -115,8 +116,8 @@ body {
     text-align: center;
     width: 340px;
     box-shadow: 0 20px 45px rgba(101, 88, 232, 0.25);
+    transition: transform 0.3s ease;
 }
-
 .quiz-icon {
     font-size: 75px;
     margin-bottom: 20px;
@@ -185,14 +186,9 @@ footer {
     }
 }
 
-body 
-{
-    overflow-x: hidden;
-}
 
-.quiz-card {
-    transition: transform 0.3s ease;
-}
+
+
 
 .quiz-card:hover {
     transform: translateY(-8px);
@@ -262,54 +258,47 @@ body
     background: #493bc5;
 }
 
-/* Quiz Question Page */
 
-body {
-    overflow-x: hidden;
-}
 
-body:has(input[type="radio"]) {
+
+.quiz-content {
     text-align: center;
-}
-
-body:has(input[type="radio"]) > center {
-    display: block;
     width: 90%;
     max-width: 650px;
     margin: 20px auto;
-    padding: 15px;
+    padding: 20px;
 }
 
-body:has(input[type="radio"]) h1 {
+.quiz-content h1 {
     color: #202344;
     font-size: 36px;
     margin: 25px 0 12px;
 }
 
-body:has(input[type="radio"]) h3 {
+.quiz-content h3 {
     color: #666b83;
     font-size: 18px;
 }
 
-body:has(input[type="radio"]) h2 {
+.quiz-content h2 {
     color: #6558e8;
     font-size: 25px;
     margin: 20px 0;
 }
 
-body:has(input[type="radio"]) input[type="radio"] {
+.quiz-content input[type="radio"] {
     accent-color: #6558e8;
     cursor: pointer;
     margin-right: 10px;
 }
 
-body:has(input[type="radio"]) label {
+.quiz-content label {
     font-size: 17px;
     color: #202344;
     cursor: pointer;
 }
 
-body:has(input[type="radio"]) button {
+.quiz-content button {
     background: #6558e8;
     color: white;
     border: none;
@@ -321,7 +310,7 @@ body:has(input[type="radio"]) button {
     transition: 0.3s;
 }
 
-body:has(input[type="radio"]) button:hover {
+.quiz-content button:hover {
     background: #493bc5;
     transform: translateY(-3px);
 }
@@ -332,4 +321,143 @@ body:has(input[type="radio"]) button:hover {
     font-weight: bold;
     color: #6558e8;
     margin: 20px auto;
+}
+/* QUIZ PAGE - NO SCROLLING */
+.quiz-page {
+    height: 100vh;
+    overflow-x: hidden;
+    overflow-y: auto;
+}
+
+.quiz-content {
+    text-align: center;
+    padding: 20px;
+}
+
+.quiz-content h1 {
+    margin: 15px 0;
+    font-size: 32px;
+}
+
+.quiz-content h3 {
+    margin-bottom: 25px;
+}
+
+.quiz-content h2 {
+    margin: 20px 0;
+    color: #6558e8;
+}
+
+.options {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    margin: 25px 0;
+}
+
+.options label {
+    font-size: 17px;
+}
+
+.options input {
+    accent-color: #6558e8;
+}
+
+.quiz-content button {
+    background: #6558e8;
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+/* Responsive Quiz Pages */
+
+@media (max-width: 600px) {
+
+    .quiz-content {
+        width: 95%;
+        padding: 15px 10px;
+    }
+
+    .quiz-content h1 {
+        font-size: 27px;
+    }
+
+    .quiz-content h3 {
+        font-size: 15px;
+    }
+
+    .quiz-content h2 {
+        font-size: 20px;
+        line-height: 1.5;
+    }
+
+    .quiz-content label {
+        font-size: 15px;
+    }
+
+    .quiz-content button {
+        width: 100%;
+        max-width: 250px;
+    }
+
+    .options {
+        align-items: flex-start;
+        text-align: left;
+        width: fit-content;
+        margin: 25px auto;
+    }
+}
+/* Answer Option Styling */
+
+.options > div {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 18px;
+    width: 100%;
+    max-width: 450px;
+    background: white;
+    border: 2px solid #e5e7eb;
+    border-radius: 10px;
+    transition: 0.3s ease;
+}
+
+.options > div:hover {
+    border-color: #6558e8;
+    background: #f0efff;
+}
+
+.options input[type="radio"]:checked + label {
+    color: #6558e8;
+    font-weight: bold;
+}
+
+.options > div:has(input:checked) {
+    border-color: #6558e8;
+    background: #f0efff;
+}
+.options .option {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 18px;
+    width: 100%;
+    max-width: 450px;
+    background: white;
+    border: 2px solid #e5e7eb;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.options .option:hover {
+    border-color: #6558e8;
+    background: #f0efff;
+}
+
+.options .option:has(input:checked) {
+    border-color: #6558e8;
+    background: #f0efff;
 }

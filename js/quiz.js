@@ -32,8 +32,8 @@ function checkQuestion(questionName, correctOption, nextPage, resetScore = false
 
 
 // QUESTION 1
-function checkAnswer() {
-    checkQuestion("answer", "option2", "question2.html", true);
+function checkAnswer1() {
+    checkQuestion("answer1", "option1", "question2.html", true);
 }
 
 
@@ -51,7 +51,7 @@ function checkAnswer3() {
 
 // QUESTION 4
 function checkAnswer4() {
-    checkQuestion("answer4", "qoption2", "question5.html");
+    checkQuestion("answer4", "qoption3", "question5.html");
 }
 
 

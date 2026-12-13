@@ -8,39 +8,43 @@
     <link rel="stylesheet" href="css/style.css">
 </head>
 
-<body>
+<body class="quiz-page">
     <nav class="navbar">
     <a href="index.html" class="nav-link">Home</a>
     </nav>
-    <center>
+    <main class="quiz-content">
         <h1>Welcome to Quiz Zone!</h1>
         <h3>Test your knowledge with our fun quizzes!</h3>
-        <br><br>
 
         <h2>2. Which HTML tag is used to define a hyperlink?</h2>
-        <br><br>
 
-        <input type="radio" id="qoption1" name="answer2">
-        <label for="qoption1">&lt;img&gt;</label>
-        <br><br>
+<div class="options">
 
-        <input type="radio" id="qoption2" name="answer2">
-        <label for="qoption2">&lt;a&gt;</label>
-        <br><br>
+    <label class="option">
+        <input type="radio" name="answer2" id="qoption1">
+        &lt;img&gt;
+    </label>
 
-        <input type="radio" id="qoption3" name="answer2">
-        <label for="qoption3">&lt;p&gt;</label>
-        <br><br>
+    <label class="option">
+        <input type="radio" name="answer2" id="qoption2">
+        &lt;a&gt;
+    </label>
 
-        <input type="radio" id="qoption4" name="answer2">
-        <label for="qoption4">&lt;h1&gt;</label>
-        <br><br>
+    <label class="option">
+        <input type="radio" name="answer2" id="qoption3">
+        &lt;p&gt;
+    </label>
 
+    <label class="option">
+        <input type="radio" name="answer2" id="qoption4">
+        &lt;h1&gt;
+    </label>
+
+</div>
         <button onclick="checkAnswer2()">Submit</button>
-
         <p id="result2"></p>
 
-    </center>
+    </main>
 
     <script src="js/quiz.js"></script>
 </body>

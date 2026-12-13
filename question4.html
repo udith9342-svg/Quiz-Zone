@@ -6,37 +6,44 @@
     <title> Quiz Zone - Question 4</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
-<body>
+<body class="quiz-page">
     <nav class="navbar">
     <a href="index.html" class="nav-link">Home</a>
     </nav>
-    <center>
+    <main class="quiz-content">
         <h1>Welcome to Quiz Zone!</h1>
         <h3>Test your knowledge with our fun quizzes!</h3>
-        <br><br>
+       
         <h2>4. What is the purpose of the &lt;head&gt; tag in HTML?</h2>
-        <br><br>
+        
 
-        <input type="radio" id="qoption1" name="answer4">
-        <label for="qoption1">To define the main content of the page</label>
-        <br><br>
+        <div class="options">
 
-        <input type="radio" id="qoption2" name="answer4">
-        <label for="qoption2">To define metadata and links to external resources</label>
-        <br><br>
+            <div>
+               <input type="radio" id="qoption1" name="answer4">
+               <label for="qoption1">To define the main content of the page</label>
+            </div>
 
-        <input type="radio" id="qoption3" name="answer4">
-        <label for="qoption3">To create a header section for the page</label>
-        <br><br>
+            <div>
+               <input type="radio" id="qoption2" name="answer4">
+               <label for="qoption2">To define metadata and links to external resources</label>
+            </div>
 
-        <input type="radio" id="qoption4" name="answer4">
-        <label for="qoption4">To define the footer section of the page</label>
-        <br><br>
+            <div>
+               <input type="radio" id="qoption3" name="answer4">
+               <label for="qoption3">To create a header section for the page</label>
+            </div>
 
+            <div>
+                <input type="radio" id="qoption4" name="answer4">
+                <label for="qoption4">To define the footer section of the page</label>
+            </div>
+
+        </div>
         <button onclick="checkAnswer4()">Submit</button>
 
         <p id="result4"></p>
-    </center>
+    </main>
 
     <script src="js/quiz.js"></script>
 </body>

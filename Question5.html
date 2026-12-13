@@ -6,38 +6,46 @@
     <title> Quiz - Zone Question 5 </title>
     <link rel="stylesheet" href="css/style.css">
 </head>
-<body>
+<body class="quiz-page">
     <nav class="navbar">
     <a href="index.html" class="nav-link">Home</a>
     </nav>
-    <center>
+    <main class="quiz-content">
         <h1>Welcome to Quiz Zone!</h1>
         <h3>Test your knowledge with our fun quizzes!</h3>
-        <br><br>
+        
 
         <h2>5. What is the correct HTML element for inserting a line break?</h2>
-        <br><br>
+        
 
-        <input type="radio" id="qoption1" name="answer5">
-        <label for="qoption1">&lt;break&gt;</label>
-        <br><br>
+<div class="options">
 
-        <input type="radio" id="qoption2" name="answer5">
-        <label for="qoption2">&lt;lb&gt;</label>
-        <br><br>
+    <label class="option">
+        <input type="radio" name="answer5" id="qoption1">
+        &lt;p&gt;
+    </label>
 
-        <input type="radio" id="qoption3" name="answer5">
-        <label for="qoption3">&lt;br&gt;</label>
-        <br><br>
+    <label class="option">
+        <input type="radio" name="answer5" id="qoption2">
+        &lt;hr&gt;
+    </label>
 
-        <input type="radio" id="qoption4" name="answer5">
-        <label for="qoption4">&lt;linebreak&gt;</label>
-        <br><br>
+    <label class="option">
+        <input type="radio" name="answer5" id="qoption3">
+        &lt;br&gt;
+    </label>
 
+    <label class="option">
+        <input type="radio" name="answer5" id="qoption4">
+        &lt;div&gt;
+    </label>
+
+</div>
         <button onclick="checkAnswer5()">Submit</button>
 
         <p id="result5"></p>
-    </center>
+    </main>
 
     <script src="js/quiz.js"></script>
+    </body>
 </html>

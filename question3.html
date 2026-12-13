@@ -3,43 +3,54 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title> Quiz Zone - Question 3</title>
+    <title>Quiz Zone - Question 3</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
-<body> 
+
+<body class="quiz-page">
+
     <nav class="navbar">
-    <a href="index.html" class="nav-link">Home</a>
+        <a href="index.html" class="nav-link">Home</a>
     </nav>
-    <center>
+
+    <main class="quiz-content">
+
         <h1>Welcome to Quiz Zone!</h1>
         <h3>Test your knowledge with our fun quizzes!</h3>
-        <br><br>
 
         <h2>3. What does CSS stand for?</h2>
-        <br><b>
 
-        <input type="radio" id="qoption1" name="answer3">
-        <label for="qoption1">Computer Style Sheets</label>
-        <br><br>
+        <div class="options">
 
-        <input type="radio" id="qoption2" name="answer3">
-        <label for="qoption2">Cascading Style Sheets</label>
-        <br><br>
+            <div>
+                <input type="radio" id="qoption1" name="answer3">
+                <label for="qoption1">Computer Style Sheets</label>
+            </div>
 
-        <input type="radio" id="qoption3" name="answer3">
-        <label for="qoption3">Creative Style Sheets</label>
-        <br><br>
+            <div>
+                <input type="radio" id="qoption2" name="answer3">
+                <label for="qoption2">Cascading Style Sheets</label>
+            </div>
 
-        <input type="radio" id="qoption4" name="answer3">
-        <label for="qoption4">Colorful Style Sheets</label>
-        <br><br>
+            <div>
+                <input type="radio" id="qoption3" name="answer3">
+                <label for="qoption3">Creative Style Sheets</label>
+            </div>
+
+            <div>
+                <input type="radio" id="qoption4" name="answer3">
+                <label for="qoption4">Colorful Style Sheets</label>
+            </div>
+
+        </div>
 
         <button onclick="checkAnswer3()">Submit</button>
 
         <p id="result3"></p>
 
-    </center>
+    </main>
 
     <script src="js/quiz.js"></script>
+
 </body>
 </html>
