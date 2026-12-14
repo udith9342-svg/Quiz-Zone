@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Take the ten-question Biology quiz on Quiz Zone.">
+    <title>Biology Quiz | Quiz Zone</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/questions.js" defer></script>
+    <script src="js/biology.js" defer></script>
+</head>
+<body class="quiz-page">
+    <nav class="navbar">
+        <a href="quiz.html" class="nav-link">Change Subject</a>
+        <a href="index.html" class="nav-link">Home</a>
+    </nav>
+    <main class="quiz-content" id="biologyQuiz">
+        <p class="tagline">BIOLOGY QUIZ</p>
+        <div class="quiz-progress-track"><div id="biologyProgress"></div></div>
+        <p id="biologyQuestionCount" class="question-count"></p>
+        <h1>Biology Quiz</h1>
+        <h2 id="biologyQuestion"></h2>
+        <form id="biologyAnswerForm">
+            <div class="options" id="biologyOptions"></div>
+            <p id="biologyFeedback" class="answer-feedback" aria-live="polite"></p>
+            <button type="submit" id="biologySubmit">Submit Answer</button>
+            <button type="button" id="biologyNext" hidden>Next Question →</button>
+        </form>
+    </main>
+</body>
+</html>

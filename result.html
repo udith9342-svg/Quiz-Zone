@@ -1,75 +1,27 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Quiz Result</title>
+    <title>Quiz Result | Quiz Zone</title>
     <link rel="stylesheet" href="css/style.css">
+    <script src="js/result.js" defer></script>
 </head>
-
 <body>
-
     <nav class="navbar">
+        <a href="quiz.html" class="nav-link">Choose Another Quiz</a>
         <a href="index.html" class="nav-link">Home</a>
     </nav>
-
-    <div class="result-container">
-
-        <h1>Your Quiz Result</h1>
-
+    <main class="result-container">
+        <h1 id="resultHeading">Your Quiz Result</h1>
         <h2 id="finalScore"></h2>
-
         <h2 id="percentage"></h2>
-
-        <div class="progress-bar">
+        <div class="progress-bar" role="progressbar" aria-label="Quiz percentage">
             <div id="progressFill"></div>
         </div>
-
         <h3 id="resultTitle"></h3>
-
         <p id="resultMessage"></p>
-
-        <button onclick="window.location.href='index.html'">
-            Back to Home
-        </button>
-
-    </div>
-
-    <script>
-        let score = Number(localStorage.getItem("quizScore")) || 0;
-        let totalQuestions = 5;
-        let percentage = (score / totalQuestions) * 100;
-
-        document.getElementById("finalScore").textContent =
-            "Your Score: " + score + " / " + totalQuestions;
-
-        document.getElementById("percentage").textContent =
-            percentage + "%";
-
-        document.getElementById("progressFill").style.width =
-            percentage + "%";
-
-        let title = "";
-        let message = "";
-
-        if (percentage >= 90) {
-            title = "Excellent! 🏆";
-            message = "Outstanding performance! Keep up the amazing work!";
-        } else if (percentage >= 70) {
-            title = "Very Good! 🌟";
-            message = "Well done! You're doing really well. Keep it up!";
-        } else if (percentage >= 50) {
-            title = "Good Effort! 👍";
-            message = "You're making progress. Keep practising!";
-        } else {
-            title = "Keep Trying! 💪";
-            message = "Don't give up! Learn from your mistakes and try again!";
-        }
-
-        document.getElementById("resultTitle").textContent = title;
-        document.getElementById("resultMessage").textContent = message;
-    </script>
-
+        <button onclick="window.location.href='quiz.html'">Try Another Quiz</button>
+    </main>
 </body>
 </html>

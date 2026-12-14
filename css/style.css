@@ -461,3 +461,64 @@ footer {
     border-color: #6558e8;
     background: #f0efff;
 }
+
+/* Subject selection */
+.subject-selection { max-width: 1000px; padding-top: 55px; }
+.subject-selection .tagline { margin-bottom: 12px; }
+.subject-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+    margin: 42px auto 20px;
+}
+.subject-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 14px;
+    min-height: 260px;
+    padding: 30px 22px;
+    border: 2px solid #e7e5ff;
+    border-radius: 20px;
+    background: #fff;
+    color: #202344;
+    font: inherit;
+    cursor: pointer;
+    box-shadow: 0 10px 28px rgba(32, 35, 68, .07);
+    transition: transform .2s ease, border-color .2s ease, box-shadow .2s ease;
+}
+.subject-card:hover, .subject-card:focus-visible {
+    transform: translateY(-5px);
+    border-color: #6558e8;
+    box-shadow: 0 16px 34px rgba(101, 88, 232, .14);
+    outline: none;
+}
+.subject-icon { font-size: 48px; }
+.subject-name { font-size: 23px; font-weight: 800; }
+.subject-description { color: #666b83; font-size: 14px; }
+.subject-action { margin-top: 8px; color: #6558e8; font-weight: 800; }
+.biology-card { border-color: #d9eee2; }
+.biology-card:hover, .biology-card:focus-visible { border-color: #26945b; }
+.biology-card .subject-action { color: #218653; }
+
+/* Biology quiz */
+.quiz-progress-track {
+    width: 100%; height: 10px; margin: 18px auto;
+    overflow: hidden; border-radius: 20px; background: #e5e7eb;
+}
+#biologyProgress {
+    width: 0%; height: 100%; border-radius: inherit;
+    background: #6558e8; transition: width .25s ease;
+}
+.question-count { color: #666b83; font-weight: 700; }
+.answer-feedback { min-height: 28px; margin: 14px 0; line-height: 1.5; }
+.correct-feedback { color: #18834b; }
+.incorrect-feedback { color: #c0392b; }
+#biologyNext { margin-left: 8px; }
+[hidden] { display: none !important; }
+
+@media (max-width: 650px) {
+    .subject-grid { grid-template-columns: 1fr; margin-top: 28px; }
+    .subject-card { min-height: 220px; }
+    #biologyNext { margin: 12px 0 0; }
+}
