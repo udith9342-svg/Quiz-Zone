@@ -3,47 +3,41 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Quiz Zone - Quiz</title>
+    <meta name="description" content="Choose a subject and start a quiz on Quiz Zone.">
+    <title>Choose Your Quiz | Quiz Zone</title>
     <link rel="stylesheet" href="css/style.css">
+    <script src="js/app.js" defer></script>
 </head>
 <body class="quiz-page">
-
     <nav class="navbar">
         <a href="index.html" class="nav-link">Home</a>
+        <h2 class="logo">Quiz<span> Zone.</span></h2>
     </nav>
 
-    <main class="quiz-content">
-        <h1>Welcome to Quiz Zone!</h1>
-        <h3>Test your knowledge with our fun quizzes!</h3>
+    <main class="quiz-content subject-selection">
+        <p class="tagline">LEARN | PLAY | GROW</p>
+        <h1>Choose Your Subject</h1>
+        <h3>Select a quiz and test what you know.</h3>
 
-        <h2>1. What is HTML?</h2>
+        <div class="subject-grid">
+            <button class="subject-card" id="computerScienceBtn" type="button">
+                <span class="subject-icon" aria-hidden="true">💻</span>
+                <span class="subject-name">Computer Science</span>
+                <span class="subject-description">5 questions · HTML and CSS basics</span>
+                <span class="subject-action">Start Quiz →</span>
+            </button>
 
-        <div class="options">
-            <div>
-                <input type="radio" id="option1" name="answer1">
-                <label for="option1">A Programming Language</label>
-            </div>
-
-            <div>
-                <input type="radio" id="option2" name="answer1">
-                <label for="option2">A Markup Language</label>
-            </div>
-
-            <div>
-                <input type="radio" id="option3" name="answer1">
-                <label for="option3">A database language</label>
-            </div>
-
-            <div>
-                <input type="radio" id="option4" name="answer1">
-                <label for="option4">A scripting language</label>
-            </div>
+            <button class="subject-card biology-card" id="biologyBtn" type="button">
+                <span class="subject-icon" aria-hidden="true">🧬</span>
+                <span class="subject-name">Biology</span>
+                <span class="subject-description">10 questions · Human body and life science</span>
+                <span class="subject-action">Start Quiz →</span>
+            </button>
         </div>
-
-        <button onclick="checkAnswer1()">Submit</button>
-        <p id="result1"></p>
     </main>
 
-    <script src="js/quiz.js"></script>
+    <footer>
+        <p>© 2026 Quiz Zone | Learn Something New Every Day</p>
+    </footer>
 </body>
 </html>
