@@ -522,3 +522,82 @@ footer {
     .subject-card { min-height: 220px; }
     #biologyNext { margin: 12px 0 0; }
 }
+
+
+/* FINAL SUBJECT CARD COLOR OVERRIDE */
+.quiz-content.subject-selection .subject-grid .subject-card,
+.quiz-content.subject-selection .subject-grid .subject-card:hover,
+.quiz-content.subject-selection .subject-grid .subject-card:focus-visible {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+    width: 100%;
+    min-height: 260px;
+    padding: 30px 22px;
+    background-color: #ffffff !important;
+    color: #202344 !important;
+    -webkit-text-fill-color: #202344;
+    border: 2px solid #e7e5ff;
+    border-radius: 20px;
+    text-align: center;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.5;
+    box-shadow: 0 10px 28px rgba(32, 35, 68, .07);
+    transform: none;
+}
+.quiz-content.subject-selection .subject-grid .subject-card:hover,
+.quiz-content.subject-selection .subject-grid .subject-card:focus-visible {
+    border-color: #6558e8;
+    box-shadow: 0 16px 34px rgba(101, 88, 232, .14);
+    transform: translateY(-5px);
+}
+.quiz-content.subject-selection .subject-grid .subject-card.biology-card,
+.quiz-content.subject-selection .subject-grid .subject-card.biology-card:hover,
+.quiz-content.subject-selection .subject-grid .subject-card.biology-card:focus-visible {
+    border-color: #d9eee2;
+}
+.quiz-content.subject-selection .subject-grid .subject-card.biology-card:hover,
+.quiz-content.subject-selection .subject-grid .subject-card.biology-card:focus-visible {
+    border-color: #26945b;
+}
+.quiz-content.subject-selection .subject-grid .subject-card > span {
+    display: block;
+    width: 100%;
+    background: transparent !important;
+    text-align: center;
+}
+.quiz-content.subject-selection .subject-grid .subject-card .subject-icon {
+    color: inherit !important;
+    font-size: 48px;
+}
+.quiz-content.subject-selection .subject-grid .subject-card .subject-name {
+    color: #202344 !important;
+    -webkit-text-fill-color: #202344;
+    font-size: 23px;
+    font-weight: 800;
+}
+.quiz-content.subject-selection .subject-grid .subject-card .subject-description {
+    color: #666b83 !important;
+    -webkit-text-fill-color: #666b83;
+    font-size: 14px;
+    font-weight: 400;
+}
+.quiz-content.subject-selection .subject-grid .subject-card .subject-action {
+    color: #6558e8 !important;
+    -webkit-text-fill-color: #6558e8;
+    font-size: 16px;
+    font-weight: 800;
+}
+.quiz-content.subject-selection .subject-grid .subject-card.biology-card .subject-action {
+    color: #218653 !important;
+    -webkit-text-fill-color: #218653;
+}
+@media (max-width: 650px) {
+    .quiz-content.subject-selection .subject-grid .subject-card {
+        min-height: 220px;
+    }
+}
